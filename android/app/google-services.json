@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "120820829523",
+    "project_id": "practice-31ead",
+    "storage_bucket": "practice-31ead.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120820829523:android:0a051443d30ad9a0b065a6",
+        "android_client_info": {
+          "package_name": "com.dbm.demo_a"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFyfYRvgIXNmwS51bRegovowlIsP9vjtI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
